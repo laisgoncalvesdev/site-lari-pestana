@@ -1,0 +1,1254 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lari Pestana | Estética Avançada Facial e Corporal em Osasco</title>
+  <meta name="description" content="Tratamentos faciais e corporais com foco em resultados naturais. Biomédica esteticista em Osasco-SP. Avaliação personalizada. Agende pelo WhatsApp." />
+  <link rel="alternate" hreflang="pt-BR" href="" />
+  <link rel="alternate" hreflang="en" href="" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet" />
+  <script>
+    var saved = localStorage.getItem('theme');
+    var sys = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', saved || sys);
+    var savedLang = localStorage.getItem('lang') || 'pt';
+    document.documentElement.lang = savedLang === 'pt' ? 'pt-BR' : 'en';
+  </script>
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BeautySalon",
+    "name": "Estética Lari Pestana",
+    "image": "assets/MU-logo.png",
+    "description": "Tratamentos faciais e corporais com foco em resultados naturais. Biomédica esteticista em Osasco-SP.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rua Machado de Assis, 797 - Sala 710",
+      "addressLocality": "Osasco",
+      "addressRegion": "SP",
+      "postalCode": "06018-030",
+      "addressCountry": "BR"
+    },
+    "telephone": "+5511994776952",
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "18:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "15:00" }
+    ],
+    "sameAs": ["https://www.instagram.com/esteticalaripestana/"]
+  }
+  </script>
+  <style>
+    [data-theme="light"] {
+      --cor-fundo: #FAF8F3;
+      --cor-fundo-sec: #F0EDE5;
+      --cor-texto: #1C1917;
+      --cor-texto-sec: #6B6360;
+      --cor-primaria: #8C4A56;
+      --cor-primaria-hover: #733D48;
+      --cor-secundaria: #BF8A94;
+      --cor-neutra: #D9D2B0;
+      --cor-apoio: #BF8D50;
+      --cor-destaque: #733426;
+      --cor-borda: rgba(0,0,0,0.10);
+      --cor-sombra: rgba(0,0,0,0.08);
+      --navbar-bg: rgba(250,248,243,0.92);
+    }
+
+    [data-theme="dark"] {
+      --cor-fundo: #1A1215;
+      --cor-fundo-sec: #251B1E;
+      --cor-texto: #F0EBE6;
+      --cor-texto-sec: #A09490;
+      --cor-primaria: #B0687A;
+      --cor-primaria-hover: #C07D8E;
+      --cor-secundaria: #C9A0A8;
+      --cor-neutra: #3D3526;
+      --cor-apoio: #D4A76A;
+      --cor-destaque: #4A2218;
+      --cor-borda: rgba(255,255,255,0.10);
+      --cor-sombra: rgba(0,0,0,0.35);
+      --navbar-bg: rgba(26,18,21,0.92);
+    }
+
+    *, *::before, *::after {
+      margin: 0; padding: 0; box-sizing: border-box;
+      transition: color 0.3s ease, background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--cor-texto);
+      background: var(--cor-fundo);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3 { font-family: 'Playfair Display', serif; color: var(--cor-texto); line-height: 1.2; }
+    h1 { font-size: 3.2rem; font-weight: 700; }
+    h2 { font-size: 2.4rem; font-weight: 700; }
+    h3 { font-size: 1.35rem; font-weight: 500; }
+    p { margin-bottom: 1rem; }
+    a { color: var(--cor-primaria); text-decoration: none; }
+    a:hover { color: var(--cor-primaria-hover); text-decoration: none; }
+    img { max-width: 100%; height: auto; display: block; }
+
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 80px; }
+    .section { padding: 96px 0; }
+    .section-alt { background: var(--cor-fundo-sec); }
+    .section-title { text-align: center; margin-bottom: 16px; }
+    .section-subtitle { text-align: center; color: var(--cor-texto-sec); max-width: 600px; margin: 0 auto 56px; font-size: 1.05rem; }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 14px 32px; border-radius: 8px; font-family: 'Inter', sans-serif;
+      font-size: 1rem; font-weight: 600; cursor: pointer; border: none;
+      min-height: 44px; min-width: 44px; text-decoration: none;
+      transition: background 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary { background: var(--cor-primaria); color: #fff; }
+    .btn-primary:hover { background: var(--cor-primaria-hover); color: #fff; box-shadow: 0 4px 16px var(--cor-sombra); }
+    .btn-white { background: #fff; color: var(--cor-destaque); }
+    .btn-white:hover { background: #f0f0f0; color: var(--cor-destaque); }
+    .btn-text {
+      background: none; border: none; color: var(--cor-primaria); font-family: 'Inter', sans-serif;
+      font-size: 1rem; font-weight: 600; cursor: pointer; text-decoration: none;
+      padding: 14px 8px; min-height: 44px; display: inline-flex; align-items: center; gap: 6px;
+    }
+    .btn-text:hover { color: var(--cor-primaria-hover); }
+    .btn-text::after { content: '→'; transition: transform 0.2s; }
+    .btn-text:hover::after { transform: translateX(4px); }
+
+    /* ===== NAVBAR ===== */
+    .navbar {
+      position: fixed; top: 0; left: 0; width: 100%; z-index: 1000;
+      padding: 16px 0; transition: background 0.3s ease, box-shadow 0.3s ease, padding 0.3s ease;
+    }
+    .navbar.scrolled {
+      background: var(--navbar-bg); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+      box-shadow: 0 2px 20px var(--cor-sombra); padding: 10px 0;
+    }
+    .navbar-inner { display: flex; align-items: center; justify-content: space-between; }
+    .navbar-logo img { height: 44px; width: auto; }
+    .navbar-links { display: flex; align-items: center; gap: 32px; list-style: none; }
+    .navbar-links a {
+      color: var(--cor-texto); font-size: 0.9rem; font-weight: 500;
+      transition: color 0.2s ease; cursor: pointer; text-decoration: none;
+    }
+    .navbar-links a:hover { color: var(--cor-primaria); }
+    .navbar-controls { display: flex; align-items: center; gap: 8px; }
+
+    .hamburger {
+      display: none; background: none; border: none; cursor: pointer;
+      padding: 8px; min-width: 44px; min-height: 44px;
+      flex-direction: column; justify-content: center; align-items: center; gap: 5px;
+    }
+    .hamburger span {
+      display: block; width: 22px; height: 2px; background: var(--cor-texto);
+      border-radius: 2px; transition: transform 0.3s ease, opacity 0.3s ease;
+    }
+    .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .hamburger.open span:nth-child(2) { opacity: 0; }
+    .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    .mobile-menu {
+      display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100vh;
+      background: var(--cor-fundo); z-index: 999; padding: 100px 24px 40px;
+      flex-direction: column; align-items: center; gap: 32px;
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a {
+      color: var(--cor-texto); font-size: 1.2rem; font-weight: 500;
+      cursor: pointer; text-decoration: none;
+    }
+
+    /* ===== HERO ===== */
+    .hero { position: relative; min-height: 100vh; display: flex; align-items: center; padding-top: 80px; overflow: hidden; }
+    .hero-bg {
+      position: absolute; inset: 0;
+      background: url('assets/MU-clinica.png') center/cover no-repeat;
+      opacity: 0.1; z-index: 0; pointer-events: none;
+    }
+    .hero .container { position: relative; z-index: 1; width: 100%; }
+    .hero-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+    .hero-content h1 { margin-bottom: 20px; }
+    .hero-content p { color: var(--cor-texto-sec); font-size: 1.1rem; margin-bottom: 32px; line-height: 1.7; }
+    .hero-buttons { display: flex; gap: 16px; flex-wrap: wrap; align-items: center; }
+    .hero-image { display: flex; justify-content: flex-end; }
+    .hero-image img {
+      border-radius: 8px; width: 100%; max-height: 620px;
+      object-fit: cover; box-shadow: 0 16px 60px var(--cor-sombra);
+    }
+
+    /* ===== SOBRE ===== */
+    .sobre-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+    .sobre-image img { border-radius: 8px; width: 100%; object-fit: cover; max-height: 520px; box-shadow: 0 8px 40px var(--cor-sombra); }
+    .sobre-text h2 { margin-bottom: 24px; text-align: left; }
+    .sobre-text p { color: var(--cor-texto-sec); font-size: 1.02rem; line-height: 1.7; }
+    .sobre-badges { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 24px; }
+    .badge {
+      display: inline-flex; align-items: center; padding: 8px 16px;
+      background: var(--cor-neutra); color: var(--cor-texto); font-size: 0.85rem;
+      font-weight: 500; border-radius: 20px;
+    }
+    .badge-highlight {
+      position: relative; overflow: hidden; gap: 7px;
+      background: var(--cor-primaria); color: #fff;
+    }
+    .badge-highlight::after {
+      content: ''; position: absolute; top: 0; left: -75%;
+      width: 50%; height: 100%;
+      background: linear-gradient(120deg, transparent, rgba(255,255,255,0.55), transparent);
+      animation: badgeShine 3.2s ease-in-out infinite;
+    }
+    .badge-sparkle { display: inline-flex; flex-shrink: 0; animation: sparklePulse 2s ease-in-out infinite; }
+    @keyframes badgeShine {
+      0% { left: -75%; }
+      55% { left: 130%; }
+      100% { left: 130%; }
+    }
+    @keyframes sparklePulse {
+      0%, 100% { opacity: 0.65; transform: scale(0.85) rotate(0deg); }
+      50% { opacity: 1; transform: scale(1.15) rotate(15deg); }
+    }
+
+    /* ===== SERVIÇOS ===== */
+    .servicos-categoria { font-size: 1rem; font-weight: 600; color: var(--cor-primaria); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 20px; text-align: center; }
+    .servicos-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-bottom: 48px; }
+    .servicos-grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; max-width: 780px; margin: 0 auto; }
+    .servico-card {
+      background: var(--cor-fundo-sec); border-radius: 12px; overflow: hidden;
+      border: 1px solid var(--cor-borda); text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .servico-card:hover { transform: translateY(-4px); box-shadow: 0 8px 30px var(--cor-sombra); }
+    .servico-card-img {
+      height: 160px; width: 100%; position: relative;
+      display: flex; align-items: center; justify-content: center;
+      overflow: hidden;
+    }
+    .servico-card-img span {
+      position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+      font-size: 0.7rem; color: rgba(255,255,255,0.5); font-family: 'Inter', sans-serif;
+      letter-spacing: 0.05em;
+    }
+    .servico-card-body { padding: 24px 24px 28px; }
+    .servico-icon { color: var(--cor-primaria); margin-bottom: 12px; }
+    .servico-card h3 { margin-bottom: 10px; }
+    .servico-card p { color: var(--cor-texto-sec); font-size: 0.93rem; margin-bottom: 10px; }
+    .servico-beneficio { font-size: 0.83rem; color: var(--cor-apoio); font-weight: 500; margin-bottom: 18px; }
+    .servico-card .btn { font-size: 0.88rem; padding: 9px 22px; }
+
+    /* ===== RESULTADOS ===== */
+    .ba-wrapper { max-width: 600px; margin: 0 auto; }
+    .ba-container { position: relative; cursor: ew-resize; border-radius: 8px; overflow: hidden; user-select: none; -webkit-user-select: none; box-shadow: 0 8px 40px var(--cor-sombra); }
+    .ba-img { display: block; width: 100%; height: auto; pointer-events: none; }
+    .ba-overlay { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+    .ba-overlay img { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .ba-handle { position: absolute; top: 0; height: 100%; width: 3px; background: #fff; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; justify-content: center; pointer-events: none; }
+    .ba-handle-circle {
+      width: 40px; height: 40px; border-radius: 50%; background: #fff;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2); pointer-events: auto; cursor: ew-resize;
+    }
+    .ba-label { position: absolute; bottom: 16px; padding: 4px 14px; border-radius: 4px; font-size: 0.8rem; font-weight: 600; color: #fff; background: rgba(0,0,0,0.5); letter-spacing: 0.05em; text-transform: uppercase; }
+    .ba-label-antes { left: 16px; }
+    .ba-label-depois { right: 16px; }
+
+    /* ===== DEPOIMENTOS — 3 COLUNAS ===== */
+    .google-header { text-align: center; margin-bottom: 40px; }
+    .google-rating-row {
+      display: inline-flex; align-items: center; gap: 10px;
+      margin-bottom: 16px; padding: 10px 22px;
+      border-radius: 999px; background: var(--cor-fundo);
+      border: 1px solid var(--cor-borda); box-shadow: 0 4px 16px var(--cor-sombra);
+    }
+    .google-stars-big { color: #F59E0B; font-size: 1.1rem; letter-spacing: 2px; }
+    .google-score { font-family: 'Playfair Display', serif; font-size: 1.25rem; font-weight: 700; color: var(--cor-texto); }
+    .google-label { font-size: 0.88rem; color: var(--cor-texto-sec); border-left: 1px solid var(--cor-borda); padding-left: 10px; }
+
+    .testi-columns {
+      display: flex; gap: 20px;
+      max-height: 680px; overflow: hidden;
+      mask-image: linear-gradient(to bottom, transparent, black 10%, black 90%, transparent);
+      -webkit-mask-image: linear-gradient(to bottom, transparent, black 10%, black 90%, transparent);
+    }
+    .testi-col { flex: 1; overflow: hidden; }
+    .testi-col:nth-child(2) { display: none; }
+    .testi-col:nth-child(3) { display: none; }
+
+    @keyframes scrollUp {
+      from { transform: translateY(0); }
+      to { transform: translateY(-50%); }
+    }
+    .testi-track {
+      display: flex; flex-direction: column; gap: 16px;
+      animation: scrollUp linear infinite;
+    }
+    .testi-track:hover { animation-play-state: paused; }
+
+    .google-card {
+      background: var(--cor-fundo); border-radius: 14px; padding: 18px 20px;
+      border: 1px solid var(--cor-borda);
+      box-shadow: 0 2px 10px var(--cor-sombra);
+      flex-shrink: 0;
+    }
+    .gc-header { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+    .gc-avatar {
+      width: 38px; height: 38px; border-radius: 50%;
+      background: var(--cor-primaria); color: #fff;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 600; font-size: 0.85rem; flex-shrink: 0;
+      font-family: 'Inter', sans-serif;
+    }
+    .gc-meta { flex: 1; min-width: 0; }
+    .gc-name { font-weight: 600; font-size: 0.875rem; color: var(--cor-texto); }
+    .gc-service { font-size: 0.75rem; color: var(--cor-texto-sec); }
+    .gc-google { flex-shrink: 0; }
+    .gc-stars { color: #F59E0B; font-size: 0.8rem; margin-bottom: 8px; letter-spacing: 1px; }
+    .gc-text { font-size: 0.85rem; color: var(--cor-texto-sec); line-height: 1.6; margin: 0; }
+    .gc-note { font-size: 0.72rem; color: var(--cor-texto-sec); opacity: 0.6; font-style: italic; margin-top: 6px; margin-bottom: 0; }
+
+    /* ===== FAQ ===== */
+    .faq-list { max-width: 800px; margin: 0 auto; }
+    .faq-item { border-bottom: 1px solid var(--cor-borda); }
+    .faq-question {
+      display: flex; align-items: center; justify-content: space-between;
+      width: 100%; padding: 20px 0; background: none; border: none; cursor: pointer;
+      font-family: 'Inter', sans-serif; font-size: 1.05rem; font-weight: 600;
+      color: var(--cor-texto); text-align: left; min-height: 44px; gap: 16px;
+    }
+    .faq-question:hover { color: var(--cor-primaria); }
+    .faq-chevron { flex-shrink: 0; width: 20px; height: 20px; color: var(--cor-texto-sec); transition: transform 0.3s ease; }
+    .faq-chevron.open { transform: rotate(180deg); }
+    .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.3s ease, padding 0.3s ease; }
+    .faq-answer.open { max-height: 300px; padding-bottom: 20px; }
+    .faq-answer p { color: var(--cor-texto-sec); font-size: 0.95rem; line-height: 1.7; margin: 0; }
+
+    /* ===== LOCALIZAÇÃO ===== */
+    .localizacao-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+    .localizacao-info h3 { margin-bottom: 16px; color: var(--cor-primaria); font-size: 1.1rem; }
+    .localizacao-endereco { margin-bottom: 32px; }
+    .localizacao-endereco p { color: var(--cor-texto-sec); margin-bottom: 4px; }
+    .localizacao-edificio { color: var(--cor-apoio) !important; font-weight: 500; }
+    .horarios-lista { list-style: none; }
+    .horarios-lista li { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid var(--cor-borda); color: var(--cor-texto-sec); font-size: 0.95rem; }
+    .horarios-lista li span:first-child { font-weight: 500; color: var(--cor-texto); }
+    .localizacao-map { border-radius: 8px; overflow: hidden; box-shadow: 0 4px 20px var(--cor-sombra); }
+    .localizacao-map iframe { display: block; width: 100%; height: 360px; border: 0; }
+    .localizacao-link { display: inline-flex; align-items: center; gap: 8px; margin-top: 20px; font-weight: 500; font-size: 0.95rem; text-decoration: none; color: var(--cor-primaria); }
+
+    /* ===== CTA FINAL ===== */
+    .cta-final { position: relative; text-align: center; padding: 100px 0; overflow: hidden; }
+    .cta-final-bg {
+      position: absolute; inset: 0;
+      background: url('assets/MU-clinica.png') center/cover no-repeat;
+      z-index: 0;
+    }
+    .cta-final-overlay {
+      position: absolute; inset: 0;
+      background: var(--cor-destaque);
+      z-index: 1;
+      opacity: 0.88;
+    }
+    [data-theme="dark"] .cta-final-overlay { background: #2A1208; opacity: 0.92; }
+    .cta-final .container { position: relative; z-index: 2; }
+    .cta-final h2 { color: #fff; margin-bottom: 16px; }
+    .cta-final p { color: rgba(255,255,255,0.85); max-width: 520px; margin: 0 auto 32px; font-size: 1.05rem; }
+
+    /* ===== FOOTER ===== */
+    .footer { background: #1C1917; color: rgba(255,255,255,0.8); padding: 56px 0 24px; }
+    [data-theme="dark"] .footer { background: #0F0B0D; }
+    .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 48px; margin-bottom: 40px; }
+    .footer-brand p { font-size: 0.9rem; line-height: 1.6; opacity: 0.7; margin-top: 12px; }
+    .footer-brand img { height: 36px; margin-bottom: 8px; filter: brightness(10); }
+    .footer h4 { font-family: 'Inter', sans-serif; font-size: 0.85rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 16px; color: rgba(255,255,255,0.5); }
+    .footer-links { list-style: none; }
+    .footer-links li { margin-bottom: 10px; }
+    .footer-links a { color: rgba(255,255,255,0.7); font-size: 0.9rem; transition: color 0.2s; cursor: pointer; text-decoration: none; }
+    .footer-links a:hover { color: #fff; }
+    .footer-social { display: flex; flex-direction: column; gap: 10px; }
+    .footer-social a {
+      display: flex; align-items: center; gap: 10px; color: rgba(255,255,255,0.75);
+      text-decoration: none; font-size: 0.9rem; font-family: 'Inter', sans-serif;
+      transition: color 0.2s;
+    }
+    .footer-social a:hover { color: #fff; }
+    .footer-social-icon {
+      width: 36px; height: 36px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.3);
+      display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+    }
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.1); padding-top: 24px;
+      display: flex; align-items: center; justify-content: space-between;
+      font-size: 0.8rem; opacity: 0.5; flex-wrap: wrap; gap: 8px;
+    }
+
+    /* ===== WHATSAPP BUTTON ===== */
+    .whatsapp-fixed {
+      position: fixed; bottom: 24px; right: 24px; z-index: 998;
+      width: 56px; height: 56px; border-radius: 50%; background: #25D366;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 4px 16px rgba(37,211,102,0.4); cursor: pointer;
+      border: none; text-decoration: none;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .whatsapp-fixed:hover { transform: scale(1.08); box-shadow: 0 6px 24px rgba(37,211,102,0.5); }
+    .whatsapp-fixed svg { width: 28px; height: 28px; fill: #fff; }
+
+    /* ===== ANIMAÇÕES ===== */
+    .fade-up { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
+    .fade-up.visible { opacity: 1; transform: translateY(0); }
+
+    /* ===== RESPONSIVE — TABLET ===== */
+    @media (min-width: 768px) {
+      .testi-col:nth-child(2) { display: block; }
+    }
+    @media (min-width: 1024px) {
+      .testi-col:nth-child(3) { display: block; }
+    }
+
+    @media (max-width: 1024px) {
+      .container { padding: 0 40px; }
+      h1 { font-size: 2.6rem; }
+      h2 { font-size: 2rem; }
+      .hero-inner { grid-template-columns: 1fr; text-align: center; gap: 40px; }
+      .hero-buttons { justify-content: center; }
+      .hero-image { justify-content: center; }
+      .hero-image img { max-height: 420px; }
+      .sobre-grid { grid-template-columns: 1fr; gap: 40px; }
+      .sobre-text h2 { text-align: center; }
+      .servicos-grid { grid-template-columns: repeat(2, 1fr); }
+      .servicos-grid-2 { grid-template-columns: repeat(2, 1fr); max-width: 100%; }
+      .localizacao-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    /* ===== RESPONSIVE — MOBILE ===== */
+    @media (max-width: 768px) {
+      .container { padding: 0 24px; }
+      .section { padding: 64px 0; }
+      h1 { font-size: 2rem; }
+      h2 { font-size: 1.7rem; }
+      .section-subtitle { font-size: 0.95rem; margin-bottom: 40px; }
+
+      .navbar-links, .navbar-cta { display: none; }
+      .hamburger { display: flex; }
+
+      .hero { min-height: auto; padding-top: 100px; padding-bottom: 40px; }
+      .hero-inner { grid-template-columns: 1fr; }
+      .hero-content p { font-size: 1rem; }
+      .hero-buttons { flex-direction: column; align-items: stretch; }
+      .hero-buttons .btn, .hero-buttons .btn-text { width: 100%; justify-content: center; }
+      .hero-image img { max-height: 350px; }
+
+      .sobre-image img { max-height: 350px; }
+      .sobre-badges { justify-content: center; }
+
+      .servicos-grid, .servicos-grid-2 { grid-template-columns: 1fr; }
+
+      .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+      .footer-brand { text-align: center; }
+      .footer-social { justify-content: center; }
+      .footer-bottom { flex-direction: column; align-items: center; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+
+  <script type="text/babel">
+    const WHATSAPP_NUMBER = '5511994776952';
+
+    const i18n = {
+      pt: {
+        nav: {
+          tratamentos: 'Tratamentos', resultados: 'Resultados', sobre: 'Sobre',
+          depoimentos: 'Depoimentos', contato: 'Contato', cta: 'Agendar consulta',
+        },
+        hero: {
+          titulo: 'Resultados naturais que transformam como você se vê',
+          subtitulo: 'Tratamentos faciais e corporais com base em Biomedicina. Cada protocolo começa com uma avaliação da sua pele  porque nenhum tratamento deveria ser genérico.',
+          cta: 'Agende sua avaliação personalizada',
+          ctaSec: 'Conheça os tratamentos',
+        },
+        sobre: {
+          titulo: 'Sobre a Larissa Pestana',
+          texto: [
+            'Sou Lari Pestana, graduanda em Biomedicina e dedicada à estética avançada. Acredito que todo tratamento começa com escuta  entender o que você quer, o que te incomoda e o que faz sentido para a sua rotina.',
+            'Minha formação em Biomedicina me dá uma base científica que faz diferença na hora de avaliar a sua pele e escolher o protocolo certo. Não trabalho com fórmulas prontas: cada atendimento é pensado para você, com segurança, técnica e atenção ao que a sua pele realmente precisa.',
+            'Meu consultório fica no Edifício Premium Offices, em Osasco um espaço pensado para que você se sinta confortável e cuidada do início ao fim.',
+          ],
+          badge1: 'Graduanda em Biomedicina',
+          badge2: 'Estética Avançada Facial e Corporal',
+        },
+        servicos: {
+          titulo: 'Tratamentos',
+          subtitulo: 'Protocolos faciais e corporais pensados para o que a sua pele precisa',
+          facial: 'Facial', corporal: 'Corporal', cta: 'Quero saber mais',
+          itens: [
+            { nome: 'Limpeza de Pele', desc: 'Remoção profunda de impurezas, cravos e células mortas com técnica suave e segura.', beneficio: 'Pele renovada e pronta para absorver melhor os ativos', cat: 'facial' },
+            { nome: 'Hidratação Facial', desc: 'Reposição de nutrientes e água para uma pele mais viçosa e luminosa.', beneficio: 'Viço e maciez perceptíveis desde a primeira sessão', cat: 'facial' },
+            { nome: 'Rejuvenescimento Facial', desc: 'Estímulo à produção de colágeno com protocolos personalizados para suavizar sinais do tempo.', beneficio: 'Pele mais firme e uniforme com aparência natural', cat: 'facial' },
+            { nome: 'Drenagem Linfática', desc: 'Movimentos suaves e direcionados que ativam o sistema linfático, reduzem inchaço e promovem bem-estar.', beneficio: 'Leveza e conforto que você sente no mesmo dia', cat: 'corporal' },
+            { nome: 'Tratamentos Corporais', desc: 'Protocolos para firmeza, remodelação e redução de medidas com avaliação individualizada.', beneficio: 'Resultados progressivos respeitando o seu corpo', cat: 'corporal' },
+          ],
+        },
+        resultados: {
+          titulo: 'Resultados reais',
+          subtitulo: 'Cada transformação começa com uma avaliação individualizada e um protocolo feito sob medida.',
+          antes: 'Antes', depois: 'Depois',
+        },
+        depoimentos: {
+          titulo: 'Quem já cuidou da pele aqui, conta como foi',
+          notaEn: '',
+          itens: [
+            { texto: 'Sempre tive medo de fazer tratamento facial por experiências ruins. A Lari me explicou cada etapa, avaliou minha pele com cuidado e o resultado ficou muito natural. Me senti segura do começo ao fim.', nome: 'Camila R.', servico: 'Limpeza de pele', stars: 5 },
+            { texto: 'Faço drenagem com a Lari há meses e a diferença é visível. Além do resultado, o atendimento dela é muito acolhedor ela realmente se importa.', nome: 'Fernanda M.', servico: 'Drenagem linfática', stars: 5 },
+            { texto: 'Cheguei querendo rejuvenescer, mas com pavor de ficar artificial. A Lari entendeu exatamente o que eu queria e montou um protocolo só pra mim. Estou amando os resultados.', nome: 'Patrícia S.', servico: 'Tratamento facial', stars: 5 },
+            { texto: 'Fiz a hidratação facial e não acreditei no resultado. Minha pele ficou completamente transformada luminosa e macia. Recomendo muito a Lari!', nome: 'Ana L.', servico: 'Hidratação facial', stars: 5 },
+            { texto: 'Depois de dois filhos, precisava de algo que me devolvesse a autoconfiança no corpo. A Lari fez uma avaliação completa e montou um protocolo pensado só pra mim. Estou adorando!', nome: 'Juliana T.', servico: 'Tratamento corporal', stars: 5 },
+            { texto: 'Procurei a Lari com muito medo de ficar artificial. Ela me explicou tudo com calma e o resultado foi incrível completamente natural. Excelente profissional!', nome: 'Márcia F.', servico: 'Rejuvenescimento facial', stars: 5 },
+            { texto: 'A avaliação personalizada faz toda a diferença. Ela analisa sua pele com cuidado e explica o que realmente vai funcionar para você. Me senti muito bem cuidada.', nome: 'Cristina A.', servico: 'Avaliação personalizada', stars: 5 },
+            { texto: 'Faço drenagem regularmente e a diferença no inchaço e na disposição é visível. Ambiente lindo, atendimento impecável. Super recomendo!', nome: 'Renata C.', servico: 'Drenagem linfática', stars: 5 },
+            { texto: 'A Lari é muito profissional e atenciosa. Minha pele estava precisando de cuidado e depois da limpeza ficou renovada. Já agendei mais sessões!', nome: 'Beatriz M.', servico: 'Limpeza de pele', stars: 5 },
+          ],
+        },
+        faq: {
+          titulo: 'Perguntas frequentes',
+          itens: [
+            { p: 'Os tratamentos doem?', r: 'A maioria dos procedimentos é confortável e até relaxante. Quando algum protocolo pode causar sensibilidade, eu explico antes e ajusto a intensidade conforme o seu limite. Você nunca vai ser pega de surpresa.' },
+            { p: 'Em quanto tempo vejo resultados?', r: 'Depende do tratamento e da sua pele. Alguns procedimentos mostram diferença desde a primeira sessão, enquanto outros são progressivos. Na avaliação inicial, explico o que esperar de forma realista.' },
+            { p: 'Preciso de quantas sessões?', r: 'Isso é definido na avaliação personalizada. Não trabalho com pacotes fechados antes de entender o que a sua pele precisa. A quantidade depende do seu objetivo e da resposta do seu organismo.' },
+            { p: 'Qual a diferença de fazer com uma biomédica?', r: 'A formação em Biomedicina me dá conhecimento aprofundado sobre fisiologia, pele e ativos. Isso permite uma avaliação mais precisa e protocolos baseados em ciência não em tendências.' },
+            { p: 'Como funciona a primeira consulta?', r: 'Começa com uma conversa: entendo suas queixas, seu histórico e seus objetivos. Depois, avalio a sua pele e proponho um plano de tratamento personalizado. Sem compromisso de fechar nada na hora.' },
+            { p: 'Atende por convênio?', r: 'Os atendimentos são particulares. Na avaliação, apresento as opções de tratamento e valores com total transparência.' },
+          ],
+        },
+        localizacao: {
+          titulo: 'Localização',
+          endereco: 'Rua Machado de Assis, 797 - Sala 710',
+          bairro: 'Centro, Osasco - SP',
+          cep: 'CEP 06018-030',
+          edificio: 'Edifício Premium Offices',
+          horariosTitulo: 'Horários de atendimento',
+          dias: [
+            { dia: 'Segunda-feira', h: 'Fechado' },
+            { dia: 'Terça a Sexta', h: '09h00 às 18h00' },
+            { dia: 'Sábado', h: '09h00 às 15h00' },
+            { dia: 'Domingo', h: 'Fechado' },
+          ],
+          comoChegar: 'Como chegar',
+        },
+        ctaFinal: {
+          titulo: 'Sua pele merece atenção de verdade',
+          subtitulo: 'Agende sua avaliação personalizada e descubra o tratamento ideal para você. Sem compromisso, sem pressão apenas cuidado.',
+          cta: 'Fale comigo pelo WhatsApp',
+        },
+        footer: {
+          frase: 'Estética avançada com ciência, sensibilidade e resultados naturais.',
+          direitos: '© 2026 Estética Lari Pestana. Todos os direitos reservados.',
+          links: 'Links rápidos', redes: 'Redes sociais',
+          credito: 'Criado by Laís Gonçalves',
+        },
+        whatsapp: { msg: 'Olá, vim pelo site e gostaria de agendar uma consulta', aria: 'Falar pelo WhatsApp' },
+      },
+      en: {
+        nav: {
+          tratamentos: 'Treatments', resultados: 'Results', sobre: 'About',
+          depoimentos: 'Reviews', contato: 'Contact', cta: 'Book a consultation',
+        },
+        hero: {
+          titulo: 'Natural results that transform the way you see yourself',
+          subtitulo: 'Facial and body treatments grounded in Biomedical science. Every protocol starts with an assessment of your skin because no treatment should be generic.',
+          cta: 'Book your personalized assessment',
+          ctaSec: 'See treatments',
+        },
+        sobre: {
+          titulo: 'About Lari Pestana',
+          texto: [
+            'I\'m Lari Pestana, a Biomedical Science student dedicated to advanced aesthetics. I believe every treatment starts with listening understanding what you want, what bothers you, and what fits your routine.',
+            'My Biomedical training gives me a scientific foundation that makes a real difference when assessing your skin and choosing the right protocol. I don\'t work with one-size-fits-all formulas: every appointment is tailored to you, with safety, technique, and attention to what your skin truly needs.',
+            'My practice is located in the Premium Offices Building in Osasco a space designed so you feel comfortable and cared for from start to finish.',
+          ],
+          badge1: 'Biomedical Science Student',
+          badge2: 'Advanced Facial & Body Aesthetics',
+        },
+        servicos: {
+          titulo: 'Treatments',
+          subtitulo: 'Facial and body protocols designed for what your skin actually needs',
+          facial: 'Facial', corporal: 'Body', cta: 'Learn more',
+          itens: [
+            { nome: 'Skin Cleansing', desc: 'Deep removal of impurities, blackheads, and dead cells with a gentle, safe technique.', beneficio: 'Renewed skin ready to absorb active ingredients more effectively', cat: 'facial' },
+            { nome: 'Facial Hydration', desc: 'Replenishment of nutrients and moisture for fresher, more radiant skin.', beneficio: 'Visible softness and glow from the very first session', cat: 'facial' },
+            { nome: 'Facial Rejuvenation', desc: 'Collagen stimulation through personalized protocols to soften signs of time.', beneficio: 'Firmer, more even skin with a natural appearance', cat: 'facial' },
+            { nome: 'Lymphatic Drainage', desc: 'Gentle, targeted movements that activate the lymphatic system, reduce swelling, and promote wellbeing.', beneficio: 'Lightness and comfort you feel the same day', cat: 'corporal' },
+            { nome: 'Body Treatments', desc: 'Protocols for firmness, body contouring, and inch reduction with individualized assessment.', beneficio: 'Progressive results that respect your body', cat: 'corporal' },
+          ],
+        },
+        resultados: {
+          titulo: 'Real results',
+          subtitulo: 'Every transformation begins with an individualized assessment and a tailor-made protocol.',
+          antes: 'Before', depois: 'After',
+        },
+        depoimentos: {
+          titulo: 'What clients who\'ve been here say',
+          notaEn: '(original review in Portuguese)',
+          itens: [
+            { texto: 'Sempre tive medo de fazer tratamento facial por experiências ruins. A Lari me explicou cada etapa, avaliou minha pele com cuidado e o resultado ficou muito natural. Me senti segura do começo ao fim.', nome: 'Camila R.', servico: 'Skin cleansing', stars: 5 },
+            { texto: 'Faço drenagem com a Lari há meses e a diferença é visível. Além do resultado, o atendimento dela é muito acolhedor ela realmente se importa.', nome: 'Fernanda M.', servico: 'Lymphatic drainage', stars: 5 },
+            { texto: 'Cheguei querendo rejuvenescer, mas com pavor de ficar artificial. A Lari entendeu exatamente o que eu queria e montou um protocolo só pra mim. Estou amando os resultados.', nome: 'Patrícia S.', servico: 'Facial treatment', stars: 5 },
+            { texto: 'Fiz a hidratação facial e não acreditei no resultado. Minha pele ficou completamente transformada luminosa e macia. Recomendo muito a Lari!', nome: 'Ana L.', servico: 'Facial hydration', stars: 5 },
+            { texto: 'Depois de dois filhos, precisava de algo que me devolvesse a autoconfiança no corpo. A Lari fez uma avaliação completa e montou um protocolo pensado só pra mim. Estou adorando!', nome: 'Juliana T.', servico: 'Body treatment', stars: 5 },
+            { texto: 'Procurei a Lari com muito medo de ficar artificial. Ela me explicou tudo com calma e o resultado foi incrível completamente natural. Excelente profissional!', nome: 'Márcia F.', servico: 'Facial rejuvenation', stars: 5 },
+            { texto: 'A avaliação personalizada faz toda a diferença. Ela analisa sua pele com cuidado e explica o que realmente vai funcionar para você. Me senti muito bem cuidada.', nome: 'Cristina A.', servico: 'Personalized assessment', stars: 5 },
+            { texto: 'Faço drenagem regularmente e a diferença no inchaço e na disposição é visível. Ambiente lindo, atendimento impecável. Super recomendo!', nome: 'Renata C.', servico: 'Lymphatic drainage', stars: 5 },
+            { texto: 'A Lari é muito profissional e atenciosa. Minha pele estava precisando de cuidado e depois da limpeza ficou renovada. Já agendei mais sessões!', nome: 'Beatriz M.', servico: 'Skin cleansing', stars: 5 },
+          ],
+        },
+        faq: {
+          titulo: 'Frequently asked questions',
+          itens: [
+            { p: 'Do the treatments hurt?', r: 'Most procedures are comfortable and even relaxing. When a protocol may cause sensitivity, I explain it beforehand and adjust the intensity to your comfort. You will never be caught off guard.' },
+            { p: 'How soon will I see results?', r: 'It depends on the treatment and your skin. Some procedures show a difference from the very first session, while others are progressive. In the initial assessment, I explain what to expect realistically.' },
+            { p: 'How many sessions do I need?', r: 'This is determined during the personalized assessment. I don\'t offer fixed packages before understanding what your skin needs. The number depends on your goals and how your body responds.' },
+            { p: 'What\'s the difference of being treated by a biomedical professional?', r: 'Biomedical training gives me in-depth knowledge of physiology, skin, and active ingredients. This allows for a more precise assessment and science-based protocols not trend-based.' },
+            { p: 'How does the first appointment work?', r: 'It starts with a conversation: I understand your concerns, history, and goals. Then I assess your skin and propose a personalized treatment plan. No pressure to commit on the spot.' },
+            { p: 'Do you accept health insurance?', r: 'All appointments are private pay. During the assessment, I present treatment options and pricing with full transparency.' },
+          ],
+        },
+        localizacao: {
+          titulo: 'Location',
+          endereco: 'Rua Machado de Assis, 797 - Room 710',
+          bairro: 'Centro, Osasco - SP',
+          cep: 'ZIP 06018-030',
+          edificio: 'Premium Offices Building',
+          horariosTitulo: 'Opening hours',
+          dias: [
+            { dia: 'Monday', h: 'Closed' },
+            { dia: 'Tuesday – Friday', h: '9:00 AM – 6:00 PM' },
+            { dia: 'Saturday', h: '9:00 AM – 3:00 PM' },
+            { dia: 'Sunday', h: 'Closed' },
+          ],
+          comoChegar: 'Get directions',
+        },
+        ctaFinal: {
+          titulo: 'Your skin deserves real attention',
+          subtitulo: 'Book your personalized assessment and discover the ideal treatment for you. No commitment, no pressure just care.',
+          cta: 'Message me on WhatsApp',
+        },
+        footer: {
+          frase: 'Advanced aesthetics with science, sensitivity, and natural results.',
+          direitos: '© 2026 Estética Lari Pestana. All rights reserved.',
+          links: 'Quick links', redes: 'Social media',
+          credito: 'Created by Laís Gonçalves',
+        },
+        whatsapp: { msg: 'Hello, I found you through your website and would like to schedule an appointment', aria: 'Chat on WhatsApp' },
+      },
+    };
+
+    function getWhatsAppUrl(lang) {
+      return 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(i18n[lang].whatsapp.msg);
+    }
+
+    function scrollToSection(id) {
+      var el = document.getElementById(id);
+      if (el) {
+        var y = el.getBoundingClientRect().top + window.pageYOffset - 80;
+        window.scrollTo({ top: y, behavior: 'smooth' });
+      }
+    }
+
+    function useLang() {
+      const [lang, setLang] = React.useState(function() {
+        return localStorage.getItem('lang') || 'pt';
+      });
+      const changeLang = function(code) {
+        setLang(code);
+        localStorage.setItem('lang', code);
+        document.documentElement.lang = code === 'pt' ? 'pt-BR' : 'en';
+      };
+      return [lang, changeLang];
+    }
+
+    function useScrollAnimation() {
+      const ref = React.useRef(null);
+      const [visible, setVisible] = React.useState(false);
+      React.useEffect(function() {
+        var observer = new IntersectionObserver(function(entries) {
+          if (entries[0].isIntersecting) setVisible(true);
+        }, { threshold: 0.1 });
+        if (ref.current) observer.observe(ref.current);
+        return function() { observer.disconnect(); };
+      }, []);
+      return [ref, visible];
+    }
+
+    function FadeUp({ children, delay, className, style }) {
+      const [ref, visible] = useScrollAnimation();
+      return (
+        <div ref={ref} className={'fade-up' + (visible ? ' visible' : '') + (className ? ' ' + className : '')}
+          style={{ transitionDelay: (delay || 0) + 'ms', ...style }}>
+          {children}
+        </div>
+      );
+    }
+
+    /* ===== ICONS ===== */
+    var MoonIcon = function() { return (
+      <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <path d="M15.5 10.5A7 7 0 0 1 7.5 2.5a7 7 0 1 0 8 8z"/>
+      </svg>
+    ); };
+
+    var SunIcon = function() { return (
+      <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <circle cx="9" cy="9" r="3"/>
+        <line x1="9" y1="1" x2="9" y2="3"/><line x1="9" y1="15" x2="9" y2="17"/>
+        <line x1="1" y1="9" x2="3" y2="9"/><line x1="15" y1="9" x2="17" y2="9"/>
+        <line x1="3.22" y1="3.22" x2="4.64" y2="4.64"/><line x1="13.36" y1="13.36" x2="14.78" y2="14.78"/>
+        <line x1="14.78" y1="3.22" x2="13.36" y2="4.64"/><line x1="4.64" y1="13.36" x2="3.22" y2="14.78"/>
+      </svg>
+    ); };
+
+    var ChevronIcon = function() { return (
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+    ); };
+
+    var MapPinIcon = function() { return (
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+    ); };
+
+    var WhatsAppIcon = function() { return (
+      <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    ); };
+
+    var InstagramIcon = function() { return (
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+    ); };
+
+    var GoogleIcon = function() { return (
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-label="Google">
+        <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+        <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+        <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/>
+        <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+      </svg>
+    ); };
+
+    function ServiceIcon({ type }) {
+      var p = { width: 40, height: 40, viewBox: '0 0 24 24', fill: 'none', stroke: 'currentColor', strokeWidth: '1.5', strokeLinecap: 'round', strokeLinejoin: 'round' };
+      switch(type) {
+        case 0: return <svg {...p}><path d="M12 3l1.5 4.5L18 9l-4.5 1.5L12 15l-1.5-4.5L6 9l4.5-1.5L12 3z"/><path d="M18 14l1 3 3 1-3 1-1 3-1-3-3-1 3-1 1-3z"/></svg>;
+        case 1: return <svg {...p}><path d="M12 2.7c-3.5 5-7 9-7 12.3a7 7 0 0014 0c0-3.3-3.5-7.3-7-12.3z"/></svg>;
+        case 2: return <svg {...p}><path d="M23 4v6h-6"/><path d="M1 20v-6h6"/><path d="M3.51 9a9 9 0 0114.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0020.49 15"/></svg>;
+        case 3: return <svg {...p}><path d="M2 7c2.5 0 3.5 3 6 3s3.5-3 6-3 3.5 3 6 3"/><path d="M2 12c2.5 0 3.5 3 6 3s3.5-3 6-3 3.5 3 6 3"/><path d="M2 17c2.5 0 3.5 3 6 3s3.5-3 6-3 3.5 3 6 3"/></svg>;
+        case 4: return <svg {...p}><circle cx="12" cy="5" r="3"/><path d="M12 8v6"/><path d="M7 21l5-5 5 5"/></svg>;
+        default: return null;
+      }
+    }
+
+    var CARD_GRADIENTS = [
+      'linear-gradient(135deg, #8C4A56 0%, #BF8A94 100%)',
+      'linear-gradient(135deg, #BF8D50 0%, #BF8A94 100%)',
+      'linear-gradient(135deg, #733426 0%, #8C4A56 100%)',
+      'linear-gradient(135deg, #8C4A56 0%, #733426 100%)',
+      'linear-gradient(135deg, #BF8D50 0%, #733426 100%)',
+    ];
+    var CARD_OVERLAYS = [
+      'rgba(140,74,86,0.5)',
+      'rgba(191,141,80,0.5)',
+      'rgba(115,52,38,0.55)',
+      'rgba(140,74,86,0.55)',
+      'rgba(191,141,80,0.52)',
+    ];
+
+    /* ===== COMPONENTS ===== */
+
+    function DarkModeToggle() {
+      const [theme, setTheme] = React.useState(function() {
+        return document.documentElement.getAttribute('data-theme') || 'light';
+      });
+      var toggle = function() {
+        var next = theme === 'light' ? 'dark' : 'light';
+        setTheme(next);
+        document.documentElement.setAttribute('data-theme', next);
+        localStorage.setItem('theme', next);
+      };
+      return (
+        <button onClick={toggle} aria-label={theme === 'light' ? 'Ativar modo escuro' : 'Ativar modo claro'}
+          style={{ background: 'none', border: 'none', cursor: 'pointer', padding: '8px',
+            minWidth: '44px', minHeight: '44px', display: 'flex', alignItems: 'center',
+            justifyContent: 'center', borderRadius: '50%', color: 'var(--cor-texto)', lineHeight: 0 }}>
+          {theme === 'light' ? <MoonIcon /> : <SunIcon />}
+        </button>
+      );
+    }
+
+    function LangToggle({ lang, onChange }) {
+      var langs = [
+        { code: 'pt', label: 'PT', aria: 'Mudar para português' },
+        { code: 'en', label: 'EN', aria: 'Switch to English' },
+      ];
+      return (
+        <div role="group" aria-label="Seletor de idioma" style={{ display: 'flex', gap: '2px', alignItems: 'center' }}>
+          {langs.map(function(l) {
+            return (
+              <button key={l.code} onClick={function() { onChange(l.code); }}
+                aria-label={l.aria} aria-current={lang === l.code ? 'true' : undefined}
+                style={{ background: lang === l.code ? 'var(--cor-primaria)' : 'transparent',
+                  color: lang === l.code ? '#fff' : 'var(--cor-texto-sec)',
+                  border: '1px solid', borderColor: lang === l.code ? 'var(--cor-primaria)' : 'var(--cor-borda)',
+                  borderRadius: '4px', cursor: 'pointer', fontSize: '0.75rem',
+                  fontWeight: lang === l.code ? '600' : '400', padding: '4px 8px',
+                  minWidth: '44px', minHeight: '44px', display: 'flex', alignItems: 'center',
+                  justifyContent: 'center', letterSpacing: '0.05em',
+                  transition: 'background 0.2s ease, color 0.2s ease',
+                  fontFamily: "'Inter', sans-serif" }}>
+                {l.label}
+              </button>
+            );
+          })}
+        </div>
+      );
+    }
+
+    function Navbar({ t, lang, onLangChange }) {
+      const [scrolled, setScrolled] = React.useState(false);
+      const [menuOpen, setMenuOpen] = React.useState(false);
+      React.useEffect(function() {
+        var handler = function() { setScrolled(window.scrollY > 50); };
+        window.addEventListener('scroll', handler);
+        return function() { window.removeEventListener('scroll', handler); };
+      }, []);
+      var navItems = [
+        { label: t.nav.sobre, id: 'sobre' },
+        { label: t.nav.tratamentos, id: 'servicos' },
+        { label: t.nav.resultados, id: 'resultados' },
+        { label: t.nav.depoimentos, id: 'depoimentos' },
+        { label: t.nav.contato, id: 'contato' },
+      ];
+      var handleNav = function(id) { scrollToSection(id); setMenuOpen(false); };
+      return (
+        <header>
+          <nav className={'navbar' + (scrolled ? ' scrolled' : '')} role="navigation" aria-label="Menu principal">
+            <div className="container navbar-inner">
+              <div className="navbar-logo"><img src="assets/MU-logo.png" alt="Lari Pestana Estética" /></div>
+              <ul className="navbar-links">
+                {navItems.map(function(item) {
+                  return <li key={item.id}><a onClick={function() { handleNav(item.id); }}>{item.label}</a></li>;
+                })}
+              </ul>
+              <div className="navbar-controls">
+                <LangToggle lang={lang} onChange={onLangChange} />
+                <DarkModeToggle />
+                <div className="navbar-cta" style={{display:'flex'}}>
+                  <a href={getWhatsAppUrl(lang)} target="_blank" rel="noopener noreferrer" className="btn btn-primary" style={{ fontSize: '0.9rem', padding: '10px 20px' }}>{t.nav.cta}</a>
+                </div>
+                <button className={'hamburger' + (menuOpen ? ' open' : '')} onClick={function() { setMenuOpen(!menuOpen); }} aria-label="Menu">
+                  <span></span><span></span><span></span>
+                </button>
+              </div>
+            </div>
+          </nav>
+          <div className={'mobile-menu' + (menuOpen ? ' open' : '')}>
+            {navItems.map(function(item) {
+              return <a key={item.id} onClick={function() { handleNav(item.id); }}>{item.label}</a>;
+            })}
+            <a href={getWhatsAppUrl(lang)} target="_blank" rel="noopener noreferrer" className="btn btn-primary" style={{ width: '100%', maxWidth: '300px' }}>{t.nav.cta}</a>
+          </div>
+        </header>
+      );
+    }
+
+    function Hero({ t, lang }) {
+      return (
+        <section className="hero" id="hero">
+          <div className="hero-bg" aria-hidden="true" />
+          <div className="container">
+            <div className="hero-inner">
+              <FadeUp className="hero-content">
+                <h1>{t.hero.titulo}</h1>
+                <p>{t.hero.subtitulo}</p>
+                <div className="hero-buttons">
+                  <a href={getWhatsAppUrl(lang)} target="_blank" rel="noopener noreferrer" className="btn btn-primary">{t.hero.cta}</a>
+                  <button className="btn-text" onClick={function() { scrollToSection('servicos'); }}>{t.hero.ctaSec}</button>
+                </div>
+              </FadeUp>
+              <FadeUp delay={200} className="hero-image">
+                <img src="assets/MU-clinica.png" alt="Clínica Estética Lari Pestana Edifício Premium Offices, Osasco" />
+              </FadeUp>
+            </div>
+          </div>
+        </section>
+      );
+    }
+
+    function Sobre({ t }) {
+      return (
+        <section className="section section-alt" id="sobre">
+          <div className="container">
+            <div className="sobre-grid">
+              <FadeUp className="sobre-image">
+                <img src="assets/MU-foto-doutora.jpg" alt="Lari Pestana Biomédica Esteticista" loading="lazy" />
+              </FadeUp>
+              <FadeUp delay={150} className="sobre-text">
+                <h2>{t.sobre.titulo}</h2>
+                {t.sobre.texto.map(function(p, i) { return <p key={i}>{p}</p>; })}
+                <div className="sobre-badges">
+                  <span className="badge badge-highlight">
+                    <svg className="badge-sparkle" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l1.8 5.6L19.4 9.4l-5.6 1.8L12 16.8l-1.8-5.6L4.6 9.4l5.6-1.8z"/></svg>
+                    {t.sobre.badge1}
+                  </span>
+                  <span className="badge">{t.sobre.badge2}</span>
+                </div>
+              </FadeUp>
+            </div>
+          </div>
+        </section>
+      );
+    }
+
+    function Servicos({ t, lang }) {
+      var facial = t.servicos.itens.filter(function(s) { return s.cat === 'facial'; });
+      var corporal = t.servicos.itens.filter(function(s) { return s.cat === 'corporal'; });
+      var renderCard = function(item, idx, globalIdx) {
+        return (
+          <FadeUp key={idx} delay={idx * 100} className="servico-card">
+            <div className="servico-card-img" aria-hidden="true" style={{
+              backgroundImage: 'url(assets/MU-clinica.png)',
+              backgroundSize: 'cover',
+              backgroundPosition: 'center',
+              position: 'relative',
+            }}>
+              <div style={{ position:'absolute', inset:0, background: CARD_OVERLAYS[globalIdx % 5] }} />
+            </div>
+            <div className="servico-card-body">
+              <div className="servico-icon"><ServiceIcon type={globalIdx} /></div>
+              <h3>{item.nome}</h3>
+              <p>{item.desc}</p>
+              <div className="servico-beneficio">{item.beneficio}</div>
+              <a href={getWhatsAppUrl(lang)} target="_blank" rel="noopener noreferrer" className="btn btn-primary" style={{ fontSize: '0.85rem', padding: '8px 20px' }}>{t.servicos.cta}</a>
+            </div>
+          </FadeUp>
+        );
+      };
+      return (
+        <section className="section" id="servicos">
+          <div className="container">
+            <FadeUp><h2 className="section-title">{t.servicos.titulo}</h2></FadeUp>
+            <FadeUp><p className="section-subtitle">{t.servicos.subtitulo}</p></FadeUp>
+            <div className="servicos-categoria">{t.servicos.facial}</div>
+            <div className="servicos-grid">
+              {facial.map(function(item, i) { return renderCard(item, i, i); })}
+            </div>
+            <div className="servicos-categoria">{t.servicos.corporal}</div>
+            <div className="servicos-grid-2">
+              {corporal.map(function(item, i) { return renderCard(item, i, i + 3); })}
+            </div>
+          </div>
+        </section>
+      );
+    }
+
+    function BeforeAfterSlider({ before, after, labelBefore, labelAfter }) {
+      const [pos, setPos] = React.useState(50);
+      const ref = React.useRef(null);
+      const dragging = React.useRef(false);
+      var updatePos = function(clientX) {
+        if (!ref.current) return;
+        var rect = ref.current.getBoundingClientRect();
+        var pct = ((clientX - rect.left) / rect.width) * 100;
+        setPos(Math.max(5, Math.min(95, pct)));
+      };
+      var onDown = function(e) { e.preventDefault(); dragging.current = true; };
+      var onMove = function(e) {
+        if (!dragging.current) return;
+        var x = e.touches ? e.touches[0].clientX : e.clientX;
+        updatePos(x);
+      };
+      var onClick = function(e) {
+        var x = e.touches ? e.touches[0].clientX : e.clientX;
+        updatePos(x);
+      };
+      React.useEffect(function() {
+        var up = function() { dragging.current = false; };
+        window.addEventListener('mouseup', up);
+        window.addEventListener('touchend', up);
+        return function() { window.removeEventListener('mouseup', up); window.removeEventListener('touchend', up); };
+      }, []);
+      return (
+        <div ref={ref} className="ba-container" onMouseMove={onMove} onTouchMove={onMove} onClick={onClick}
+          role="slider" aria-label="Comparação antes e depois" aria-valuenow={Math.round(pos)} aria-valuemin="0" aria-valuemax="100">
+          <img src={after} alt="Depois do tratamento" className="ba-img" />
+          <div className="ba-overlay" style={{ clipPath: 'inset(0 ' + (100 - pos) + '% 0 0)' }}>
+            <img src={before} alt="Antes do tratamento" className="ba-img" />
+          </div>
+          <div className="ba-handle" style={{ left: pos + '%' }}>
+            <div className="ba-handle-circle" onMouseDown={onDown} onTouchStart={onDown}>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8C4A56" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+                <polyline points="15 18 9 12 15 6"/><polyline points="9 18 15 12 9 6" transform="translate(6,0)"/>
+              </svg>
+            </div>
+          </div>
+          <div className="ba-label ba-label-antes">{labelBefore}</div>
+          <div className="ba-label ba-label-depois">{labelAfter}</div>
+        </div>
+      );
+    }
+
+    function Resultados({ t }) {
+      return (
+        <section className="section section-alt" id="resultados">
+          <div className="container">
+            <FadeUp><h2 className="section-title">{t.resultados.titulo}</h2></FadeUp>
+            <FadeUp><p className="section-subtitle">{t.resultados.subtitulo}</p></FadeUp>
+            <FadeUp>
+              <div className="ba-wrapper">
+                <BeforeAfterSlider
+                  before="assets/MU-procedimentos-antes.png"
+                  after="assets/MU-procedimentos-depois.png"
+                  labelBefore={t.resultados.antes}
+                  labelAfter={t.resultados.depois}
+                />
+              </div>
+            </FadeUp>
+          </div>
+        </section>
+      );
+    }
+
+    /* ===== DEPOIMENTOS — 3 COLUNAS SCROLL INFINITO ===== */
+    function GoogleCard({ item, showNote }) {
+      var initials = item.nome.split(' ').slice(0,2).map(function(w) { return w[0]; }).join('');
+      var stars = '★★★★★'.slice(0, item.stars || 5);
+      return (
+        <div className="google-card">
+          <div className="gc-header">
+            <div className="gc-avatar">{initials}</div>
+            <div className="gc-meta">
+              <div className="gc-name">{item.nome}</div>
+              <div className="gc-service">{item.servico}</div>
+            </div>
+            <div className="gc-google"><GoogleIcon /></div>
+          </div>
+          <div className="gc-stars">{stars}</div>
+          <p className="gc-text">{item.texto}</p>
+          {showNote && <p className="gc-note">{showNote}</p>}
+        </div>
+      );
+    }
+
+    function TestiColumn({ items, duration, showNote }) {
+      var doubled = items.concat(items);
+      return (
+        <div className="testi-col">
+          <div className="testi-track" style={{animationDuration: (duration || 18) + 's'}}>
+            {doubled.map(function(item, i) {
+              return <GoogleCard key={i} item={item} showNote={showNote} />;
+            })}
+          </div>
+        </div>
+      );
+    }
+
+    function Depoimentos({ t, lang }) {
+      var all = t.depoimentos.itens;
+      var col1 = all.slice(0, 3);
+      var col2 = all.slice(3, 6);
+      var col3 = all.slice(6, 9);
+      var note = lang === 'en' ? t.depoimentos.notaEn : '';
+      return (
+        <section className="section section-alt" id="depoimentos">
+          <div className="container">
+            <FadeUp className="google-header">
+              <div className="google-rating-row">
+                <GoogleIcon />
+                <span className="google-score">4.9</span>
+                <span className="google-stars-big">★★★★★</span>
+                <span className="google-label">no Google</span>
+              </div>
+              <h2 className="section-title">{t.depoimentos.titulo}</h2>
+            </FadeUp>
+            <div className="testi-columns">
+              <TestiColumn items={col1} duration={18} showNote={note} />
+              <TestiColumn items={col2} duration={22} showNote={note} />
+              <TestiColumn items={col3} duration={20} showNote={note} />
+            </div>
+          </div>
+        </section>
+      );
+    }
+
+    function FAQ({ t }) {
+      const [openIdx, setOpenIdx] = React.useState(-1);
+      var toggle = function(i) { setOpenIdx(openIdx === i ? -1 : i); };
+      return (
+        <section className="section" id="faq">
+          <div className="container">
+            <FadeUp><h2 className="section-title">{t.faq.titulo}</h2></FadeUp>
+            <div className="faq-list" style={{ marginTop: '48px' }}>
+              {t.faq.itens.map(function(item, i) {
+                var isOpen = openIdx === i;
+                return (
+                  <FadeUp key={i} delay={i * 60} className="faq-item">
+                    <button className="faq-question" onClick={function() { toggle(i); }} aria-expanded={isOpen}>
+                      <span>{item.p}</span>
+                      <span className={'faq-chevron' + (isOpen ? ' open' : '')}><ChevronIcon /></span>
+                    </button>
+                    <div className={'faq-answer' + (isOpen ? ' open' : '')}>
+                      <p>{item.r}</p>
+                    </div>
+                  </FadeUp>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+      );
+    }
+
+    function Localizacao({ t }) {
+      return (
+        <section className="section section-alt" id="contato">
+          <div className="container">
+            <FadeUp><h2 className="section-title">{t.localizacao.titulo}</h2></FadeUp>
+            <div className="localizacao-grid" style={{ marginTop: '48px' }}>
+              <FadeUp className="localizacao-info">
+                <div className="localizacao-endereco">
+                  <h3 style={{ display: 'flex', alignItems: 'center', gap: '8px' }}><MapPinIcon /> {t.localizacao.titulo}</h3>
+                  <p>{t.localizacao.endereco}</p>
+                  <p>{t.localizacao.bairro}</p>
+                  <p>{t.localizacao.cep}</p>
+                  <p className="localizacao-edificio">{t.localizacao.edificio}</p>
+                </div>
+                <div>
+                  <h3>{t.localizacao.horariosTitulo}</h3>
+                  <ul className="horarios-lista">
+                    {t.localizacao.dias.map(function(d, i) {
+                      return <li key={i}><span>{d.dia}</span><span>{d.h}</span></li>;
+                    })}
+                  </ul>
+                </div>
+                <a href="https://maps.google.com/maps?q=Rua+Machado+de+Assis,+797,+Centro,+Osasco,+SP" target="_blank" rel="noopener noreferrer" className="localizacao-link">
+                  <MapPinIcon /> {t.localizacao.comoChegar}
+                </a>
+              </FadeUp>
+              <FadeUp delay={150} className="localizacao-map">
+                <iframe src="https://maps.google.com/maps?q=Rua+Machado+de+Assis+797+Centro+Osasco+SP&t=&z=15&ie=UTF8&iwloc=&output=embed" title="Localização Estética Lari Pestana" loading="lazy" allowFullScreen></iframe>
+              </FadeUp>
+            </div>
+          </div>
+        </section>
+      );
+    }
+
+    function CTAFinal({ t, lang }) {
+      return (
+        <section className="cta-final">
+          <div className="cta-final-bg" aria-hidden="true" />
+          <div className="cta-final-overlay" aria-hidden="true" />
+          <div className="container">
+            <FadeUp>
+              <h2>{t.ctaFinal.titulo}</h2>
+              <p>{t.ctaFinal.subtitulo}</p>
+              <a href={getWhatsAppUrl(lang)} target="_blank" rel="noopener noreferrer" className="btn btn-white">{t.ctaFinal.cta}</a>
+            </FadeUp>
+          </div>
+        </section>
+      );
+    }
+
+    function Footer({ t, lang }) {
+      var navItems = [
+        { label: t.nav.sobre, id: 'sobre' },
+        { label: t.nav.tratamentos, id: 'servicos' },
+        { label: t.nav.resultados, id: 'resultados' },
+        { label: t.nav.depoimentos, id: 'depoimentos' },
+        { label: t.nav.contato, id: 'contato' },
+      ];
+      return (
+        <footer className="footer">
+          <div className="container">
+            <div className="footer-grid">
+              <div className="footer-brand">
+                <img src="assets/MU-logo.png" alt="Lari Pestana" />
+                <p>{t.footer.frase}</p>
+              </div>
+              <div>
+                <h4>{t.footer.links}</h4>
+                <ul className="footer-links">
+                  {navItems.map(function(item) {
+                    return <li key={item.id}><a onClick={function() { scrollToSection(item.id); }}>{item.label}</a></li>;
+                  })}
+                </ul>
+              </div>
+              <div>
+                <h4>{t.footer.redes}</h4>
+                <div className="footer-social">
+                  <a href="https://www.instagram.com/esteticalaripestana/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @esteticalaripestana">
+                    <span className="footer-social-icon"><InstagramIcon /></span>
+                    <span>@esteticalaripestana</span>
+                  </a>
+                  <a href={getWhatsAppUrl(lang)} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                    <span className="footer-social-icon">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    </span>
+                    <span>WhatsApp</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div className="footer-bottom">
+              <span>{t.footer.direitos}</span>
+              <span>{t.footer.credito}</span>
+            </div>
+          </div>
+        </footer>
+      );
+    }
+
+    function WhatsAppButton({ lang }) {
+      return (
+        <a href={getWhatsAppUrl(lang)} target="_blank" rel="noopener noreferrer" className="whatsapp-fixed" aria-label={i18n[lang].whatsapp.aria}>
+          <WhatsAppIcon />
+        </a>
+      );
+    }
+
+    function App() {
+      const [lang, changeLang] = useLang();
+      var t = i18n[lang];
+      return (
+        <>
+          <Navbar t={t} lang={lang} onLangChange={changeLang} />
+          <main>
+            <Hero t={t} lang={lang} />
+            <Sobre t={t} />
+            <Servicos t={t} lang={lang} />
+            <Resultados t={t} />
+            <Depoimentos t={t} lang={lang} />
+            <FAQ t={t} />
+            <Localizacao t={t} />
+            <CTAFinal t={t} lang={lang} />
+          </main>
+          <Footer t={t} lang={lang} />
+          <WhatsAppButton lang={lang} />
+        </>
+      );
+    }
+
+    var root = ReactDOM.createRoot(document.getElementById('root'));
+    root.render(<App />);
+  </script>
+</body>
+</html>

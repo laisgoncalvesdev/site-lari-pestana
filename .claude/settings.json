@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git init*)",
+      "Bash(git add*)",
+      "Bash(git commit*)",
+      "Bash(git status*)",
+      "Bash(git diff*)",
+      "Bash(git log*)",
+      "Bash(git branch*)",
+      "Bash(git checkout*)",
+      "Bash(git remote*)",
+      "Bash(git push*)",
+      "Bash(gh repo create*)",
+      "Bash(gh repo view*)",
+      "Bash(vercel*)",
+      "Bash(npx serve*)",
+      "Bash(python -m http.server*)",
+      "Bash(python3 -m http.server*)"
+    ],
+    "deny": [
+      "Bash(git push --force*)",
+      "Bash(git push -f*)",
+      "Bash(gh repo delete*)",
+      "Bash(rm -rf*)"
+    ]
+  }
+}
